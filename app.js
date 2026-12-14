@@ -13,4 +13,4 @@ search.addEventListener('input',renderCities);renderCities();
 // Demonstration only: no purchase or personal data is processed.
 const planDemo=document.querySelector('#plan-demo');
 const prices={Monthly:'$34.99 per month',Quarterly:'$98.97 every 3 months',Annual:'$359.88 per year'};
-if(planDemo) planDemo.addEventListener('submit',event=>{event.preventDefault();const plan=event.submitter?.value;if(!prices[plan])return;const status=document.querySelector('#plan-status');status.textContent='Selected: '+plan+' — '+prices[plan]+'. Demo only; no payment or subscription created.';status.focus();});
+if(planDemo) planDemo.addEventListener('submit',event=>{event.preventDefault();const plan=event.submitter?.value;if(!prices[plan])return;const status=document.querySelector('#plan-status');status.textContent=plan+' Plan Selected — '+prices[plan]+'. Thank you for your interest in Marlowby! Our subscription service is launching soon.';status.focus();});
