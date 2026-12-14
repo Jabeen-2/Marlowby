@@ -10,3 +10,7 @@ function renderCities(){
 }
 search.addEventListener('input',renderCities);renderCities();
 document.querySelector('#login').addEventListener('submit',event=>{event.preventDefault();document.querySelector('#status').textContent='Authentication is not implemented in this starter.';event.currentTarget.reset();});
+
+// Demonstration only: no purchase or personal data is processed.
+const planDemo=document.querySelector('#plan-demo');
+if(planDemo) planDemo.addEventListener('submit',event=>{event.preventDefault();document.querySelector('#plan-status').textContent='Selected: '+document.querySelector('#frequency').value+'. This is a preview, not an actual subscription.';});
