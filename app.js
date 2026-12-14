@@ -9,7 +9,6 @@ function renderCities(){
  if(!matches.length) results.textContent='No matching cities.';
 }
 search.addEventListener('input',renderCities);renderCities();
-document.querySelector('#login').addEventListener('submit',event=>{event.preventDefault();document.querySelector('#status').textContent='Authentication is not implemented in this starter.';event.currentTarget.reset();});
 
 // Demonstration only: no purchase or personal data is processed.
 const planDemo=document.querySelector('#plan-demo');
